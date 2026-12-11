@@ -1,7 +1,7 @@
 export type CompanyRequest = {
     companyName: string;
     telephoneCompany: string;
-    companyCNPJ: string | null;
+    companyCnpj: string | null;
 };
 
 export type IndividualClient = {
