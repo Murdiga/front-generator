@@ -30,7 +30,7 @@ export class Home {
     companyRequest: {
       companyName: '',
       telephoneCompany: '',
-      companyCNPJ: null
+      companyCnpj: null
     },
     clientRequest: {
       type: 'PF',
@@ -154,7 +154,7 @@ export class Home {
 
   onCompanyCnpjInput(value: string): void {
     const cnpj = value.replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 14);
-    this.request.companyRequest.companyCNPJ = cnpj || null;
+    this.request.companyRequest.companyCnpj = cnpj || null;
     this.companyCnpjInput = this.formatDocumentInput(cnpj, 'cnpj');
   }
 
@@ -397,7 +397,7 @@ export class Home {
       companyRequest: {
         companyName: '',
         telephoneCompany: '',
-        companyCNPJ: null,
+        companyCnpj: null,
       },
       clientRequest: {
         type: 'PF',
